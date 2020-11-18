@@ -91,6 +91,8 @@ Loading a Score
 * GUIDO and MIDI scores can be loaded in a piano rool with “pianorollf”: a piano roll defined by a guido file (with “.gmn” extension) or by a midi file (with “.mid” extension).
 Create a Cursor Synced to a Score
 
+Adding a synced cursor to a score
+
 * Create a short score: /ITL/scene/score set gmn “[a a a a a a]”
 
 * Create a cursor with an ellipse: /ITL/scene/cursor set ellipse 0.1 0.1
