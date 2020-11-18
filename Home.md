@@ -1,4 +1,4 @@
-
+Download the Max and Pd examples from https://github.com/ultranoise/inscore-toolkit for better following this mini tutorial.
 
 All messages are written for OSC messaging format within Max or Pd patches.
 
